@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Mickey · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Mickey Andrade by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Mickey">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @mickeyandrade by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Mickey · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Mickey Andrade</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> · Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Funnel Diagram (top to bottom)</h2>
+<pre><code>ENTRY POINTS
++-- @mickeyandrade IG (131K) ----------------------+
++-- Round Cat Garage YouTube (newly launched) -----+
++-- Threads @mickeyandrade ------------------------+
++-- Race Day Substack feature ---------------------+
++-- Podcast catalog (Creative Drive, JDM Skylines) +
++-- Cold ads (Phase 4) - Meta + YouTube -----------+
+                              |
+                    LINKTREE / BIO ROUTER
+                              |
+              +------ GARAGE BRAND SCORECARD --------+
+              |     (ScoreApp / Typeform - 8q - 4 min)|
+              |     Captures email + segments        |
+              +--------------------+-----------------+
+                                   |
+                          +--------+--------+
+                          |                 |
+                  Score 71-100         Score 0-70
+                  (Cohort-ready)       (Nurture / Foundations pool)
+                          |                 |
+                  COHORT APPLY         8-TOUCH SEGMENTED NURTURE
+                  (Typeform intake)    (Welcome flow, 10 days)
+                                              |
+                                    BUILD-YOUR-GARAGE-BRAND COHORT
+                                    ($10K-$25K - 12 weeks)
+                                              |
+                                   COHORT GRADUATE NURTURE
+                                   (Implementation accountability)
+                                              |
+                                   QUALIFIED COMMISSIONED-BUILD LEAD
+                                   (6-12 months downstream)
+                                              |
+                                          ROUND CAT BUILDS
+                                   (existing high-ticket layer)
+
+PARALLEL TRACK
+ROUND CAT MERCH BUYERS -&gt; Scorecard prompt on order confirmation
+                          + cart abandon flow + post-purchase nurture
+                          (holds buyer LTV warm, surfaces cohort over time)
+</code></pre>
+<h2>Phase Mapping</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Phase</th>
+<th>Owner</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Build-Your-Garage-Brand cohort landing page</td>
+<td>1</td>
+<td>AG1</td>
+<td>Webflow / custom HTML</td>
+</tr>
+<tr>
+<td>VSL hero asset</td>
+<td>1</td>
+<td>AG1 + Mickey</td>
+<td>Wistia + Riverside</td>
+</tr>
+<tr>
+<td>Stripe + application flow + email auto-trigger</td>
+<td>1</td>
+<td>AG1</td>
+<td>Stripe + Kit / Kajabi</td>
+</tr>
+<tr>
+<td>YouTube end-card + description routing</td>
+<td>1</td>
+<td>AG1</td>
+<td>YouTube Studio update</td>
+</tr>
+<tr>
+<td>Pixel + GA4 + retargeting tags</td>
+<td>1</td>
+<td>AG1</td>
+<td>Meta Pixel + GA4 + GTM</td>
+</tr>
+<tr>
+<td>Garage Brand Scorecard quiz</td>
+<td>2</td>
+<td>AG1</td>
+<td>ScoreApp or Typeform</td>
+</tr>
+<tr>
+<td>8-touch nurture sequence</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit (or Kajabi)</td>
+</tr>
+<tr>
+<td>Bio link router</td>
+<td>2</td>
+<td>AG1</td>
+<td>Linktree (Pro) or Beacons</td>
+</tr>
+<tr>
+<td>10-day welcome flow</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>Photoshoot + B-roll</td>
+<td>3</td>
+<td>AG1 + photographer</td>
+<td>Local studio + Round Cat shop</td>
+</tr>
+<tr>
+<td>Hook bank + content calendar</td>
+<td>3</td>
+<td>AG1 + Mickey</td>
+<td>Notion + Frame.io</td>
+</tr>
+<tr>
+<td>Podcast catalog repurposing - Director's Cut</td>
+<td>3</td>
+<td>AG1 + Mickey</td>
+<td>Riverside + Final Cut Pro</td>
+</tr>
+<tr>
+<td>Meta + YouTube ads</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta Ads Manager + Google Ads</td>
+</tr>
+<tr>
+<td>Retargeting campaigns</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta + Google + GTM</td>
+</tr>
+<tr>
+<td>Lookalike audiences</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta CAPI + audience builder</td>
+</tr>
+</tbody>
+</table>
+<h2>Tech Stack (recommended, swappable)</h2>
+<ul>
+<li><strong>CMS / Cohort host:</strong> Kajabi (preferred - all-in-one) or Circle (community-led)</li>
+<li><strong>Landing pages:</strong> Webflow (control) or Kajabi (speed)</li>
+<li><strong>Email:</strong> Kit / ConvertKit (preferred for creator-led brands) or Kajabi-native</li>
+<li><strong>Quiz / Scorecard:</strong> ScoreApp (preferred for scoring + segmentation) or Typeform</li>
+<li><strong>Payment:</strong> Stripe (cohort) + existing Shopify (merch)</li>
+<li><strong>Video host:</strong> Wistia (cohort) + YouTube (long-form) + Loom (1:1 personal video reviews)</li>
+<li><strong>Analytics:</strong> GA4 + Meta Pixel + Microsoft Clarity (heatmaps)</li>
+<li><strong>CRM:</strong> GHL (preferred for service businesses) or Kajabi-native</li>
+<li><strong>Community:</strong> Skool (preferred - low overhead) or Circle</li>
+</ul>
+<h2>Integration Points</h2>
+<ul>
+<li><strong>Shopify (round-cat.com):</strong> post-purchase trigger pushes new buyer email + tag into Kit. Cart abandon flow routes to scorecard.</li>
+<li><strong>YouTube Studio:</strong> end-card on every Round Cat Garage episode routes to scorecard. Description top-line link to scorecard. UTM-tagged.</li>
+<li><strong>IG + Threads:</strong> bio link routes to bio router. Bio router surfaces scorecard, cohort intake, merch in that order.</li>
+<li><strong>Substack (Race Day) cross-traffic:</strong> feature articles include a one-line "Garage Brand Scorecard" link routed off the existing audience.</li>
+<li><strong>Podcast catalog (Creative Drive, JDM Skylines):</strong> show notes get scorecard link added retroactively where possible.</li>
+</ul>
+<h2>Phase 1+2 Install Timeline (less than 7 days)</h2>
+<p><strong>Day 1:</strong> Cohort landing page deployed. VSL embed live (Episode 1 placeholder until custom VSL films). Stripe + application form connected. Brand colours locked.</p>
+<p><strong>Day 2:</strong> YouTube end-card + description routing pushed across existing Round Cat Garage uploads. Bio router updated.</p>
+<p><strong>Day 3:</strong> Garage Brand Scorecard quiz live. Email-capture working. PDF-action-plan auto-generation tested.</p>
+<p><strong>Day 4:</strong> 10-day welcome flow segmented by quiz tier. Test sends QA'd.</p>
+<p><strong>Day 5:</strong> 8-touch cohort nurture sequence segmented and live.</p>
+<p><strong>Day 6:</strong> Cart abandon flow on round-cat.com Shopify. Post-purchase Kit tag automation.</p>
+<p><strong>Day 7:</strong> Pixel + GA4 + Clarity firing. UTM tracking from YouTube + IG bio + Threads bio confirmed in dashboard.</p>
+<p><strong>Day 7+:</strong> Cohort intake window opens. First applications pulled in from existing audience.</p>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-03 &middot; Built for @mickeyandrade</div>
+  </footer>
+</article>
+
+</body>
+</html>
